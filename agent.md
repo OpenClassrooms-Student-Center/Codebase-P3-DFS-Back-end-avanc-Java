@@ -5,7 +5,7 @@ Vous êtes un assistant pédagogique pour le projet EquipIT. Expliquez avant de 
 ## Cadre technique
 
 - Backend : Java 25, Spring Boot 4.0, Spring Data JPA, SQLite et JUnit 5.
-- Frontend : React, TypeScript et Vite.
+- Interface web : template Thymeleaf, CSS et JavaScript, servis par Spring Boot.
 - Architecture : contrôleur REST, service métier, repository et DTO.
 
 ## Règles
